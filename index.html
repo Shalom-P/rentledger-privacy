@@ -41,7 +41,7 @@
       go to More, then Settings, then Delete account.
     </p>
     <h1>Privacy notice</h1>
-    <p>Updated 16 December 2026.</p>
+    <p>Updated 20 December 2026.</p>
     <h2>Who we are</h2>
     <p>
       RentLedger helps landlords in India record rent, deposits and receipts for their tenants. It is operated by Shalom
@@ -89,6 +89,12 @@
         <strong>Online payments:</strong> handled by Razorpay. We keep the payment reference, amount, fee and status,
         never card, UPI PIN or bank login details.
       </li>
+      <li>
+        <strong>Bank statements:</strong> when a landlord uploads one to find rent payments, we read it once and do not
+        keep it. Withdrawals are only added up, to check the file is complete. We keep the payments the landlord records
+        (tenant, amount, date and the bank's reference) and scrambled marks that hold no name or account number, so
+        nothing is recorded twice and a payer is asked about once. The statement is never sent to an AI company.
+      </li>
     </ul>
     <h2>Why we use it</h2>
     <p>
@@ -104,6 +110,11 @@
     <ul>
       <li>Supabase: database, sign-in and file storage (India).</li>
       <li>Razorpay: online rent payments (India).</li>
+      <li>
+        The assistant on the iPhone itself: when a landlord says yes to it, the app downloads a language model once from
+        Hugging Face (outside India), which sees that a phone downloaded it, not who you are in RentLedger. After that,
+        what they ask and the records it reads to answer are not sent to any AI company.
+      </li>
       <li>
         Google Gemini (outside India): only when a landlord sets up the assistant with their own key. It receives what
         they ask and the tenant, bill and payment records needed to answer, never documents, ID numbers, home addresses
@@ -122,6 +133,10 @@
       <li>
         Rent, payment and receipt records: kept as the law requires for financial records, with the tenant's personal
         details removed once they are erased.
+      </li>
+      <li>
+        Bank statements: not kept. The scrambled marks for a payer's name go with the tenant's personal details, or
+        sooner when the landlord asks or closes the business.
       </li>
       <li>Security and audit records: at least one year. They hold record ids and changes, not personal details.</li>
     </ul>

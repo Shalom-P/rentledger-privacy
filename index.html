@@ -86,10 +86,6 @@
         ID). Aadhaar copies must be masked (first 8 digits hidden), and the landlord confirms this when uploading one.
       </li>
       <li>
-        <strong>Online payments:</strong> handled by Razorpay. We keep the payment reference, amount, fee and status,
-        never card, UPI PIN or bank login details.
-      </li>
-      <li>
         <strong>Bank statements:</strong> when a landlord uploads one to find rent payments, we read it once and do not
         keep it. Withdrawals are only added up, to check the file is complete. We keep the payments the landlord records
         (tenant, amount, date and the bank's reference) and scrambled marks that hold no name or account number, so
@@ -106,9 +102,8 @@
     <h2>Why we use it</h2>
     <p>
       Only to run the tenancy: record and collect rent, issue receipts, send the landlord's monthly summary and, if the
-      tenant opted in, rent reminders by email or WhatsApp, settle deposits at move-out, and keep the records the law
-      requires. We do not sell data, show advertising or use it for marketing, and we use no analytics, advertising or
-      tracking.
+      tenant opted in, rent reminders by email, settle deposits at move-out, and keep the records the law requires. We
+      do not sell data, show advertising or use it for marketing, and we use no analytics, advertising or tracking.
     </p>
     <h2>Where it is stored and who helps us</h2>
     <p>
@@ -116,7 +111,6 @@
     </p>
     <ul>
       <li>Supabase: database, sign-in and file storage (India).</li>
-      <li>Razorpay: online rent payments (India).</li>
       <li>
         The assistant on the iPhone itself: when a landlord says yes to it, the app downloads a language model once from
         Hugging Face (outside India), which sees that a phone downloaded it, not who you are in RentLedger. After that,
@@ -128,7 +122,6 @@
         or bank details.
       </li>
       <li>Resend: email delivery.</li>
-      <li>Meta (WhatsApp): rent summaries and reminders, only to numbers that opted in.</li>
     </ul>
     <h2>How long we keep it</h2>
     <ul>
